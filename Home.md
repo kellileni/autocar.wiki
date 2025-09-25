@@ -1,2 +1,3 @@
-<img width="581" height="357" alt="robo" src="https://github.com/user-attachments/assets/0673df59-24d7-4dd5-a7c5-4af487fd0d96" />
+
+<img width="1046" height="593" alt="robo1" src="https://github.com/user-attachments/assets/4f4f672e-fac1-40b9-ad3c-d912ef76ac25" />
 
