@@ -22,8 +22,13 @@
  Testar e fazer o carrinho andar
 
  nome dos integrantes 
+
  Daniel Dantas
+
  João Ricardo
+
  Kelli Leni
+
  Andy Josmar
+
  Gabriel Marques
