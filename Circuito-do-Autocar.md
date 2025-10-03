@@ -6,8 +6,7 @@
 
  ## circuito com o interruptor geral
 
-<img width="739" height="439" alt="circuito total" src="https://github.com/user-attachments/assets/b9bd1756-41d2-474f-bbd4-3fe779665e22" />
-
+<img width="687" height="432" alt="Captura de tela 2025-10-03 143751" src="https://github.com/user-attachments/assets/0039e9ee-3fa1-4f69-b312-08af094d1dc1" />
 
  ## circuito final 
  esse foi o circuito decidido para montar o Autocar
