@@ -8,3 +8,6 @@
 
 
 
+
+<img width="930" height="626" alt="circuito autocar" src="https://github.com/user-attachments/assets/d150eb04-c522-43ed-83ef-1c3d5395c1f4" />
+
