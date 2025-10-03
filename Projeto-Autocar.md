@@ -19,7 +19,7 @@
 4º passo
  Montar a fiação completa.
  Ajustar os detalhes finais.
- Testar e fazer o carrinho andar
+ Testar e fazer o carrinho andar 
 
  nome dos integrantes 
 
