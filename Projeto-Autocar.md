@@ -21,6 +21,7 @@
 
  -Soldar os motores:
  https://youtu.be/MJF3RquRH34?si=JLc9o8oZuM8N2-14
+
  -Juntar os fios certinho.
 
  -Testar pra ver se a roda gira:
