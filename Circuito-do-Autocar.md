@@ -8,7 +8,7 @@
  esse foi o circuito decidido para montar o Autocar
 
 
-<img width="687" height="432" alt="Captura de tela 2025-10-03 143751" src="https://github.com/user-attachments/assets/0039e9ee-3fa1-4f69-b312-08af094d1dc1" />
+<img width="985" height="567" alt="versao nova" src="https://github.com/user-attachments/assets/4e28ee1a-938c-43b6-8650-063f6240bca5" />
 
  
 
