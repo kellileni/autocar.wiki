@@ -2,10 +2,15 @@
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 1º passo:separar materiais 
+
  -Testar as pilhas q estejam acima de 1.3
+
  -Ver se os motores estão funcionando.
+
  -Achar o ponto certo dos interruptor.
+
  -Suporte de pilhas 
+
  -Fita dupla face, Cola quente, parafusos e separar fios 
 
 2º passo 
