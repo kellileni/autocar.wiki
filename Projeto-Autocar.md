@@ -11,7 +11,8 @@
 2º passo 
  Fazer as soldas.
  Montar a base do carrinho.
- Soldar os motores: https://youtu.be/MJF3RquRH34?si=JLc9o8oZuM8N2-14
+ Soldar os motores:
+ https://youtu.be/MJF3RquRH34?si=JLc9o8oZuM8N2-14
  Juntar os fios certinho.
  Testar pra ver se a roda gira
  (O robô se move sempre para frente com ambos os motores ligados. O sistema de desvio é acionado por duas antenas que funcionam como sensores mecânicos.
