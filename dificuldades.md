@@ -1,3 +1,4 @@
 - Tivemos algumas dificuldades na parte dos circuitos do robô AutoCar principalmente pra ligar o motor das rodas os sensores a bateria e o interruptor foi meio complicado no começo porque qualquer erro já fazia tudo parar de funcionar mas depois de alguns testes e correções conseguimos fazer tudo funcionar direitinho e entender melhor como as peças se conectam
 - dificuldade em encontrar o ponto comum do interrupitor deslizante 
-- teve curto circuito no robô o grupo desanimou mais seguimos e tentamos denovo e no final deu tudo certo
+- teve curto circuito no robô os fios derreteram e o grupo desanimou mais seguimos e tentamos denovo e no final deu tudo certo
+-foi sim um desafio para montar nosso robô mais persistindo todos conseguimos
