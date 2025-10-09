@@ -1,4 +1,4 @@
- ## cicuito sem interruptor geral 
+ ## circuito sem interruptor geral 
 
 <img width="870" height="527" alt="1" src="https://github.com/user-attachments/assets/edeeccd7-ac7c-4b48-a0b1-fdb69c456cc9" />
 
