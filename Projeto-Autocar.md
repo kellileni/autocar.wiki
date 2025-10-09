@@ -29,6 +29,7 @@ Dessa forma, o robô automaticamente desvia dos obstáculos usando a chave fim d
 
 4º passo 
 um exemplo da foto 
+
 <img width="303" height="191" alt="imagem" src="https://github.com/user-attachments/assets/5141c875-20af-407f-9b46-6d1b31a4aedd" />
 
 
