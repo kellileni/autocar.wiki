@@ -14,7 +14,7 @@
  Soldar os motores:
  https://youtu.be/MJF3RquRH34?si=JLc9o8oZuM8N2-14
  Juntar os fios certinho.
- Testar pra ver se a roda gira
+ Testar pra ver se a roda gira:
  (O robô se move sempre para frente com ambos os motores ligados. O sistema de desvio é acionado por duas antenas que funcionam como sensores mecânicos.
 Detecção: Se uma antena toca um obstáculo, ela pressiona a chave fim de curso correspondente.
 Inversão: Essa chave inverte a corrente do motor do lado oposto à colisão, fazendo-o girar para trás.
@@ -26,6 +26,7 @@ Dessa forma, o robô automaticamente desvia dos obstáculos usando a chave fim d
  Montar a fiação completa.
  Ajustar os detalhes finais.
  Testar e fazer o carrinho andar 
+
 4º passo 
 um exemplo da foto 
 <img width="303" height="191" alt="imagem" src="https://github.com/user-attachments/assets/5141c875-20af-407f-9b46-6d1b31a4aedd" />
