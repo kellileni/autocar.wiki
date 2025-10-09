@@ -20,6 +20,8 @@
  Montar a fiação completa.
  Ajustar os detalhes finais.
  Testar e fazer o carrinho andar 
+------------------------------------------------------------------------------------------------------------------------------------------
+https://youtu.be/MJF3RquRH34?si=JLc9o8oZuM8N2-14
 
  nome dos integrantes 
 
